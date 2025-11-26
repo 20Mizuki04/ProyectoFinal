@@ -1,0 +1,46 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2025-11-26 20:06:04 #1 store] 
+Database 'C:\Users\Ilargi\Desktop\IS2\ProyectoFinal\Rides24\src\main\resources\rides.temp' is opened by 16736@DESKTOP-HSBRNNI
+
+[2025-11-26 20:06:05 #2 type.registry] 
+New type domain.Driver
+
+[2025-11-26 20:06:05 #3 type] 
+Type domain.Driver is not enhanced.
+
+[2025-11-26 20:06:05 #4 type.registry] 
+New type domain.Ride
+
+[2025-11-26 20:06:05 #5 type] 
+Type domain.Ride is not enhanced.
+
+[2025-11-26 20:06:05 #6 type.registry] 
+New type java.util.Vector<java.lang.Object>
+
+[2025-11-26 20:06:05 #7 type.registry] 
+New type java.util.Vector<domain.Ride>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2025-11-26 20:25:47 #1 store] 
+Database 'C:\Users\Ilargi\Desktop\IS2\ProyectoFinal\Rides24\src\main\resources\rides.temp' is opened by 21256@DESKTOP-HSBRNNI
+
+[2025-11-26 20:25:47 #2 type.registry] 
+New type domain.Driver
+
+[2025-11-26 20:25:47 #3 type] 
+Type domain.Driver is not enhanced.
+
+[2025-11-26 20:25:47 #4 type.registry] 
+New type domain.Ride
+
+[2025-11-26 20:25:47 #5 type] 
+Type domain.Ride is not enhanced.
+
+[2025-11-26 20:25:47 #6 type.registry] 
+New type java.util.Vector<java.lang.Object>
+
+[2025-11-26 20:25:47 #7 type.registry] 
+New type java.util.Vector<domain.Ride>
+
